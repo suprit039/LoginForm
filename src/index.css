@@ -1,0 +1,7 @@
+body{
+  margin:0;
+  min-height:100vh;
+  background:linear-gradient(#2A00B7,#42006C);
+  box-sizing: border-box;
+  overflow: auto;
+}

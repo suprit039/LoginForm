@@ -1,0 +1,96 @@
+/* body{
+  margin:0;
+  min-height:100vh;
+  background:linear-gradient(#2A00B7,#42006C);
+  box-sizing: border-box;
+  overflow: auto;
+} */
+.container{
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    flex-direction:column;
+    margin:auto;
+    margin-top: 170px;
+    background:#fff;
+    padding-bottom: 30px;
+    width:600px;
+}
+.header{
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    gap:9px;
+    width:100%;
+    margin-top:30px;
+}
+.text{
+    font-size:38px;
+    font-weight:700 ;
+    color:#350592;
+}
+.underline{
+    width:61px;
+    height:6px;
+    background:#3c009d;
+    border-radius:9px;
+}
+.inputs{
+    display: flex;
+    flex-direction: column;
+    margin-top:55px;
+    gap:25px;
+}
+.input{
+    display:flex;
+    align-items:center;
+    margin:auto;
+    width:480px;
+    height:72px;
+    background:#EAEAEA;
+    border-radius: 6px;
+}
+.input img{
+    margin: 0 30px;
+}
+.input input{
+    height: 50px;
+    width: 400px;
+    background:transparent;
+    border:none;
+    outline:none;
+    font-size:19px;
+}
+.forgot-password{
+    text-align:left;
+    padding-left: 62px;
+    margin-top:27px;
+    font-size:18px;
+    color:#878484;
+}
+.forgot-password span{
+    color:#3c009d;
+}
+.submit-container{
+    display:flex;
+    justify-content: flex-start;
+    gap:30px;
+    margin:60px auto;
+}
+.submit{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #fff;
+    height: 52px;
+    width: 189px;
+    background: #3c009d;
+    font-size: 18px;
+    border-radius: 30px;
+    cursor:pointer;
+}
+.gray{
+    background:#EAEAEA;
+    color:#878484;
+}
